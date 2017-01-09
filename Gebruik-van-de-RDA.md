@@ -19,5 +19,5 @@ Het nadeel van deze methode is dat als de master wijzigt, jij een gedateerde ver
 Beter is het om dit project te `forken` om het vervolgens te `klonen` naar jouw lokale omgeving. Hiermee kun je makkelijker wijzigingen in het project ophalen en synchroniseren met je lokale kopie. En, als je dat zou wil ook een bijdragen leveren. Dit vereist een gebruikersaccount bij GitHub en wat lokale installatie. Echt moeilijk is het niet maar je moet je er wel even in verdiepen. Ik adviseer je om te beginnen met de volgende video's waarin stapsgewijs verder wordt geholpen. 
 
 | GIT - een introductie | GIT - installatie|
-|-----------------------|------------------|
-|<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://www.youtube.com/yt/brand/media/image/yt-brand-downloads-icon-for-web.png" alt="GIT introductie" width="40" height="30" border="10" /> align="center" </a>
+|:-----------------------:|------------------|
+|<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://www.youtube.com/yt/brand/media/image/yt-brand-downloads-icon-for-web.png" alt="GIT introductie" width="40" height="30" border="10" /></a>
