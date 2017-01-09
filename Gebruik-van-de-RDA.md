@@ -20,4 +20,4 @@ Beter is het om dit project te `forken` om het vervolgens te `klonen` naar jouw 
 
 | GIT - een introductie | GIT - installatie|
 |-----------------------|------------------|
-|<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://yt3.ggpht.com/-HpWA5PLuqW8/AAAAAAAAAAI/AAAAAAAAAAA/Xhinrzk3i_U/s900-c-k-no-mo-rj-c0xffffff/photo.jpg" alt="GIT introductie" width="40" height="30" border="10" /></a>
+|<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://www.youtube.com/yt/brand/media/image/yt-brand-downloads-icon-for-web.png" alt="GIT introductie" width="40" height="30" border="10" /> align="center" </a>
