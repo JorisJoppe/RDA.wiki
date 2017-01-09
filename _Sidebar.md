@@ -6,10 +6,14 @@ Algemeen
 
 ***
 
+Analyses
+* BTW
+* Loonbelasting
+
+***
 ACL
 * Conventies
 * Import
-* Analyses
 
 ***
 
