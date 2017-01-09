@@ -3,7 +3,7 @@
 ## REFERENTIESET DATA-ANALYSE
 ### Introductie
 
-Het GitHub project referentieset data-analyse (hierna *RDA*) is ontstaan uit wens om kennisdeling omtrent data-analyse in domein van accountants, administratie en fiscaliteit vorm te geven. De initiërende partijen hebben daarbij bewust gekozen voor open source in de veronderstelling dat een brede groep professionals baat heeft bij, en bij wil dragen aan dit 'body of knowledge'.
+Het GitHub project referentieset data-analyse (hierna *RDA*) is ontstaan uit de wens om kennisdeling omtrent data-analyse in domein van accountants, administratie en fiscaliteit beter vorm te geven. De initiërende partijen hebben daarbij bewust gekozen voor open source in de veronderstelling dat een brede groep professionals baat heeft bij, en wil bijdragen aan dit 'body of knowledge'.
 
 De doelstelling is om te komen tot een breed gedragen generiek toepasbare set analyses. Analyses moeten bijdragen aan:
 
