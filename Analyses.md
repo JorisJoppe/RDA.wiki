@@ -9,7 +9,7 @@ In deze sectie van de Wiki zijn de functionele beschrijvingen van analyses opgen
 |Verkennende analyses                            |
 |Financiering en werkkapitaal                    |
 |Salaris en loonbelasting                        |
-|Omzetbelasting                                  |
+|[Omzetbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses_Omzetbelasting)                                  |
 |...                                             |
 |...                                             |
 |...                                             |
