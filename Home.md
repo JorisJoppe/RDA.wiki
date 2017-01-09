@@ -1,6 +1,3 @@
-<p align="right">
-  <img src="images/logo.png" alt="purpleyellowcircle"/>
-</p>
 ## REFERENTIESET DATA-ANALYSE
 ### Introductie
 
