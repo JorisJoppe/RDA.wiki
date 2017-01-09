@@ -1,6 +1,3 @@
-<img src="https://github.com/JorisJoppe/RDA/blob/master/images/logo.png"
- alt="rda logo" title="logo" align="right" />
-
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving|Overzicht van afnemers en leveranciers van transacties met btw, waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
