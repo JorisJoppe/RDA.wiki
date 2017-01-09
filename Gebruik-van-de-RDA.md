@@ -19,8 +19,8 @@ Het nadeel van deze methode is dat als de master wijzigt, jij een gedateerde ver
 Beter is het om dit project te `forken` om het vervolgens te `klonen` naar jouw lokale omgeving. Hiermee kun je makkelijker wijzigingen in het project ophalen en synchroniseren met je lokale kopie. En, als je dat zou wil ook een bijdragen leveren. Dit vereist een gebruikersaccount bij GitHub en wat lokale installatie. Echt moeilijk is het niet maar je moet je er wel even in verdiepen. Ik adviseer je om te beginnen met de volgende video's waarin stapsgewijs verder wordt geholpen. 
 
 | Ondwerp | Link|
-|:-----------------------|:------------------:|
-|Git introductie         |<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT introductie" width="40" height="30" border="10" /></a>|
-|Git installatie         |<a href="https://www.youtube.com/watch?v=7Inc0G0wutk" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT installatie" width="40" height="30" border="10" /></a>|
-
+|:------------------------------------------------------------------------|:------------------:|
+|Git een korte introductie                                                |<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT introductie" width="40" height="30" border="10" /></a>|
+|Git installatie van Git andere noodzakelijke zaken om te beginnen        |<a href="https://www.youtube.com/watch?v=7Inc0G0wutk" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT installatie" width="40" height="30" border="10" /></a>|
+|Git commits - ofwel hoe je wijzigingen door voert in een software project |<a href="https://www.youtube.com/watch?annotation_id=annotation_2715859739&feature=iv&src_vid=WxMFZncm12s&v=A-Cll9jEnnM" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT installatie" width="40" height="30" border="10" /></a>|
 
