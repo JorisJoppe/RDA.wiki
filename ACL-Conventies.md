@@ -1,3 +1,11 @@
 <img src="https://pbs.twimg.com/profile_images/378800000623610259/6b25d02a52f9e944bfd17981071ab758.png"
  alt="rda logo" title="logo" align="right" width="80"/>
-Hier worden de ACL conventies beschreven
+De interpretatie en het efficiënt gebruik van ACL wordt in belangrijke mate vergroot als scripts op een consistente wijze tot worden geschreven. De scripts die onderdeel uit maken van de RDA zullen daarom zoveel als mogelijk de volgende conventies hanteren:
+
+* tabellen gebruik voor de analyse worden ingelezen en in het ACL project opgeslagen in een input-folder
+* gegenereerde output wordt in het ACL project opgeslagen in een ouput-folder
+* eventueel gecreëerde tussenbestanden worden na afronding van het script geautomatiseerd verwijderd
+* waar mogelijk worden veldnamen zoals gedefinieerd in de importroutine gehanteerd. Dit zullen, zoveel als mogelijk de veldnamen uit de auditfile definitie zijn
+* nieuw aangemaakte velden krijgen een duidelijke naam met een prefix a_
+* in scripts aangemaakte variabelen krijgen een prefix v_
+* indien een analyse bestaat uit meerdere scripts (bijvoorbeeld bij een DO ... WHILE .... loop) worden verwijzen de bij elkaar behorende batchbestanden naar elkaar en blijkt uit de naamgeving duidelijk dat deze bij elkaar horen (de meest geëigende manier hiervoor is het gebruik van een suffix en adequate documentatie in de scripts zelf)
