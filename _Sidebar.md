@@ -12,8 +12,8 @@ Analyses
 
 ***
 [ACL](https://github.com/JorisJoppe/RDA/wiki/ACL)
-* Conventies
-* Import
+* [Conventies](https://github.com/JorisJoppe/RDA/wiki/ACL-Conventies)
+* [Import](https://github.com/JorisJoppe/RDA/wiki/ACL-Import)
 
 ***
 
