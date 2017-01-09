@@ -18,9 +18,7 @@ Hierbij wordt uit gegevaan van een aantal veronderstellingen:
 2. Alhoewel de auditfile-familie vaak de databron zal zijn, is de inhoud van de analyse een belangrijk uitgangspunt. Dit betekent dat sommige analyses niet uitgevoerd kunnen worden met alleen auditfiles maar dat data uit andere bronnen noodzakelijk is. 
 3. Sommige analyses zullen gebruik maken van het referentiegrootboekschema. 
 
-### status 5 januari 2017
-
-Het GitHub open source project is opgezet door ondergetekende. Doelstellingen van deze eerste aanzet zijn:
+### status januari 2017
 
 - documenteren van een aantal analyses om het concept te beproeven
 - ervaring opdoen met documentatie in GitHub (Wiki, GitHub Pages, Readme.md files, etc.)
