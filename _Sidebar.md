@@ -1,5 +1,5 @@
 Algemeen
-* Introductie
+* [Introductie](https://github.com/JorisJoppe/RDA/wiki)
 * Gebruik van de RDA
 * Bijdragen aan de RDA
 * Resources en contact
