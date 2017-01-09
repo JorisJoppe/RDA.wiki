@@ -1,7 +1,7 @@
 ## ACL ANALYSES
 
 <img src="https://pbs.twimg.com/profile_images/378800000623610259/6b25d02a52f9e944bfd17981071ab758.png"
- alt="rda logo" title="logo" align="right" style="width: 40px/>
+ alt="rda logo" title="logo" align="right"/>
 In de ACL directory van dit project worden batch bestanden opgeslagen die door ACL gebruikt worden om data te importeren en  analyses uit te voeren. 
 
 ### Doelstelling
