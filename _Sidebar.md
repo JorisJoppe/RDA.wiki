@@ -6,9 +6,9 @@ Algemeen
 
 ***
 
-Analyses
-* BTW
-* Loonbelasting
+[Analyses](https://github.com/JorisJoppe/RDA/wiki/Analyses)
+* [BTW](https://github.com/JorisJoppe/RDA/wiki/Analyses_BTW)
+* [Loonbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses_loonbelasting)
 
 ***
 [ACL](https://github.com/JorisJoppe/RDA/wiki/ACL)
