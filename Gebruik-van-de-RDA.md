@@ -18,11 +18,13 @@ Het nadeel van deze methode is dat als de master wijzigt, jij een gedateerde ver
 ####De iets moeilijkere maar duurzame manier
 Beter is het om dit project te `forken` om het vervolgens te `klonen` naar jouw lokale omgeving. Hiermee kun je makkelijker wijzigingen in het project ophalen en synchroniseren met je lokale kopie. En, als je dat zou wil ook een bijdragen leveren. Dit vereist een gebruikersaccount bij GitHub en wat lokale installatie. Echt moeilijk is het niet maar je moet je er wel even in verdiepen. Ik adviseer je om te beginnen met de volgende video's waarin stapsgewijs verder wordt geholpen. 
 
-| Ondwerp | Link|
+| Onderwerp | Link|
 |:------------------------------------------------------------------------|:------------------:|
 |Git een korte introductie                                                |<a href="https://youtu.be/FyfwLX4HAxM" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT introductie" width="40" height="30" border="10" /></a>|
 |Git installatie van Git andere noodzakelijke zaken om te beginnen        |<a href="https://www.youtube.com/watch?v=7Inc0G0wutk" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT installatie" width="40" height="30" border="10" /></a>|
 |Git commits - ofwel hoe je wijzigingen door voert in een software project |<a href="https://www.youtube.com/watch?annotation_id=annotation_2715859739&feature=iv&src_vid=WxMFZncm12s&v=A-Cll9jEnnM" target="_blank"><img src="https://github.com/JorisJoppe/RDA/blob/master/images/YouTube-icon-full_color.png" alt="GIT installatie" width="40" height="30" border="10" /></a>|
 
 Dit zijn een aantal onderwerpen die je op weg helpen met GitHub. De youtube serie "GitHub & Git Foundations" behandelt nog meer onderwerpen. Versiebeheer met Git is indrukwekkend en als je met een team druk bent met data-analyse is het zeker de moeite waard om te kijken of dit ook in jouw praktijk nuttig kan zijn. 
+
+Als je het project lokaal hebt staan, kun je aan de slag. In de sectie van jouw _tool of choice_ wordt, voor zover nodig, toegelicht hoe je met de scripts aan de slag kunt. 
 
