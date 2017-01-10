@@ -6,8 +6,8 @@ Algemeen
 
 [Analyses](https://github.com/JorisJoppe/RDA/wiki/Analyses)
 * [Verkennende analyses](https://github.com/JorisJoppe/RDA/wiki/Analyses_Verkennende_analyses)
-* [Financiering en werkkapitaal](https://github.com/JorisJoppe/RDA/wiki/Analyses_Financiering_en_werkkapitaal)
-* [Salaris en loonbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses_Salaris_en_loonbelasting)
+* [Financiering en werkkapitaal](https://github.com/JorisJoppe/RDA/wiki/Analyses-Financiering-en-werkkapitaal)
+* [Salaris en loonbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses-Salaris-en-loonbelasting)
 * [Omzetbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses_Omzetbelasting)
 
 [ACL](https://github.com/JorisJoppe/RDA/wiki/ACL)
