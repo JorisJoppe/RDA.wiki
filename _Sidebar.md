@@ -19,10 +19,10 @@ Algemeen
 
 ***
 
-IDEA
+[IDEA](https://github.com/JorisJoppe/RDA/wiki/IDEA)
 ***
 
-LavaStorm
+[LavaStorm](https://github.com/JorisJoppe/RDA/wiki/Lavastorm)
 ***
 
-SQL
+[SQL](https://github.com/JorisJoppe/RDA/wiki/SQL)
