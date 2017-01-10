@@ -4,7 +4,7 @@ Analyse scripts helpen ACL gebruikers eenvoudig auditfile gebaseerde analyses ui
 
 De batchbestanden waarin de scripts voor ACL zijn beschreven kunnen, door de gebruiker in de werkdirectory geplaatst worden en om vervolgens vanuit ACL uit te voeren via:
 
-DO SCRIPT "naam van het batch bestand".bat
+`DO SCRIPT "naam van het batch bestand".bat`
 
 De batchbestanden veronderstellen dat auditfiles zijn geïmporteerd volgens de importroutines die als onderdeel van dit project zijn gedefinieerd. Deze importroutines bepalen:
 
