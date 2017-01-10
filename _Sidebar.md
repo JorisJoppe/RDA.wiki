@@ -1,4 +1,4 @@
-Algemeen
+[Algemeen](https://github.com/JorisJoppe/RDA/wiki/REFERENTIESET-DATA-ANALYSE)
 * [Introductie](https://github.com/JorisJoppe/RDA/wiki)
 * [Gebruik van de RDA](https://github.com/JorisJoppe/RDA/wiki/Gebruik-van-de-RDA)
 * [Bijdragen aan de RDA](https://github.com/JorisJoppe/RDA/wiki/Bijdragen-aan-de-RDA)
