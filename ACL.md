@@ -1,3 +1,5 @@
+<img src="https://pbs.twimg.com/profile_images/378800000623610259/6b25d02a52f9e944bfd17981071ab758.png"
+ alt="rda logo" title="logo" align="right" width="80"/>
 Analyse scripts helpen ACL gebruikers eenvoudig auditfile gebaseerde analyses uit te voeren. Per analyse is een wiki-pagina beschikbaar waarin een functionele beschrijving van de analyse is opgenomen (ook gelden voor andere oplossingen dan ACL).
 
 De batchbestanden waarin de scripts voor ACL zijn beschreven kunnen, door de gebruiker in de werkdirectory geplaatst worden en om vervolgens vanuit ACL uit te voeren via:
