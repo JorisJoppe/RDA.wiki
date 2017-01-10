@@ -22,8 +22,8 @@ Hieronder volgt toelichting op de bestanden die in import [directory](https://gi
 | [import_list.bat](https://github.com/JorisJoppe/RDA/blob/master/B_SCRIPTS/B1_ACL/B1_ACL_IMPORT/import_list.bat)| Dit script bepaalt hoeveel XAF bestanden in de werk director voorkomen en zal per XAF de import routine opstarten met script import_header.bat|
 | import_header.bat| Dit script leest de header van het auditfile in om te bepalen wat het bronsysteem is en welk daadwerkelijk importscript opgestart moet worden.|
 | import_"naam_versie_bron".bat| Dit is het daadwerkelijke importscript (hiervan zijn dus meerdere versies)| 
-| wsp_"naam_versie_bron".wsp| Dit is een workspace waarin de als `CHARACTER` geïmporteerde velden worden omgezet naar de formaten en namen zoals gedefiniëerd in de auditfile standaard.|
-|wsp_master.wsp| Het bestand `wsp_master.wsp` kan bij het opstellen van anderen workspaces gebruikt worden als basis.| 
+| wsp_"naam_versie_tabel".wsp| Dit zijn een workspaces per tabel waarin de als `CHARACTER` geïmporteerde velden worden omgezet naar de formaten en namen zoals gedefiniëerd in de auditfile standaard. Workspaces dienen beschikbaar te zijn voor alle in de XAF opgenomen tabellen. |
+|wsp_master_"tabel".wsp| De bestand in de folder `wsp_master` kunnen bij het opstellen van andere workspaces gebruikt worden als basis.|
 
 De scripts `import_list.bat`, `import_header.bat`, `import_"naam_versie_bron".bat` en de bijbehorende `wsp_"naam_versie_bron".wsp` verwijzen (in die volgorde) naar elkaar. Dit resulteert er in dat als het script `import_list.bat` wordt opgestart, het eind resultaat is dat alle beschikbare auditfiles zijn ingelezen, geharmoniseerd en ge-append (per in de xml opgenomen audit file). 
 
