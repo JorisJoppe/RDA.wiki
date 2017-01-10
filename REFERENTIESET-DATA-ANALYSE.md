@@ -1,5 +1,5 @@
 <img src="https://github.com/JorisJoppe/RDA/blob/master/images/logo.png"
- alt="rda logo" title="logo" align="right|top" />
+ alt="rda logo" title="logo" align="right|bottom" />
 ### Introductie
 
 Het GitHub project referentieset data-analyse (hierna *RDA*) is ontstaan uit de wens om kennisdeling omtrent data-analyse in domein van accountants, administratie en fiscaliteit beter vorm te geven. De initiërende partijen hebben daarbij bewust gekozen voor open source in de veronderstelling dat een brede groep professionals baat heeft bij, en wil bijdragen aan dit 'body of knowledge'.
