@@ -22,6 +22,7 @@ Hieronder volgt toelichting op de bestanden die in import [directory](https://gi
 | import_list.bat| Dit script bepaalt hoeveel XAF bestanden in de werk director voorkomen en zal per XAF de import routine opstarten met script import_header.bat|
 | import_header| Dit script leest de header van het auditfile in om te bepalen wat het bronsysteem is en welk daadwerkelijk importscript opgestart moet worden.|
 | import_"naam_versie_bron".bat| Dit is het daadwerkelijke importscript (hiervan zijn dus meerdere versies)| 
-| wsp_"naam_versie_bron".wsp| Dit is een workspace waarin de als `CHARACTER` geïmporteerde velden worden omgezet naar de formaten en namen zoals gedefiniëerd in de auditfile standaard. Het bestand `wsp_master.wsp` kan bij het opstellen van worksapces gebruikt worden als basis.| 
+| wsp_"naam_versie_bron".wsp| Dit is een workspace waarin de als `CHARACTER` geïmporteerde velden worden omgezet naar de formaten en namen zoals gedefiniëerd in de auditfile standaard.|
+|wsp_master.wsp| Het bestand `wsp_master.wsp` kan bij het opstellen van anderen workspaces gebruikt worden als basis.| 
 
 
