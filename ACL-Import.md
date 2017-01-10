@@ -10,14 +10,14 @@ Het uitvoeren van de gehele routine leidt ertoe dat 1 of meerdere auditfiles zij
 
 ### Opzet
 
-De scriptstructuurt gaat uit van:
+De scriptstructuur gaat uit van:
 - elk onderdeel van een auditfile wordt als separaat acl-tabel ingelezen.
 - de gedachte dat een gebruiker soms auditfiles van meerdere jaren heeft. De inleesroutine leest de auditfiles in en append de respectievelijke tabellen. 
 - sommige auditfiles wijken af van de standaard. Mogelijk moet per bronsysteem een aparte inleesroutine worden gedefinieerd. 
 
 Hieronder volgt toelichting op de bestanden die in import [directory](https://github.com/JorisJoppe/RDA/tree/master/B_SCRIPTS/B1_ACL/B1_ACL_IMPORT) te vinden zijn:
 
-| Naam          							| Doelstelling                                                             |
+| Naam          							| Doelstelling                      |
 | ----------------------------------------- | ------------------------------------------------------------------------ |
 | import_list.bat| Dit script bepaalt hoeveel XAF bestanden in de werk director voorkomen en zal per XAF de import routine opstarten met script import_header.bat|
 | import_header| Dit script leest de header van het auditfile in om te bepalen wat het bronsysteem is en welk daadwerkelijk importscript opgestart moet worden.|
