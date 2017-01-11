@@ -6,10 +6,10 @@ Het GitHub project referentieset data-analyse (hierna *RDA*) is ontstaan uit de 
 
 De doelstelling is om te komen tot een breed gedragen generiek toepasbare set analyses. Analyses moeten bijdragen aan:
 
-+ Bijdragen aan betere sturing van ondernemingen
-+ Verhogen van de kwaliteit verantwoordingen
-+ Verlagen drempel toepassen data-analyse
-+ Efficiency in bijvoorbeeld audit, samenstel of fiscale compliance/adviespraktijk.
++ Verhogen van de kwaliteit van verantwoordingen zoals jaarrekeningen fiscale aangiftes
++ Identificere van fiscale risico's
++ Verlagen drempel toepassen data-analyse in financieel administratief domein
++ Efficiency in bijvoorbeeld audit, samenstel of fiscale adviespraktijk.
 
 Hierbij wordt uit gegaan van een aantal veronderstellingen:
 
