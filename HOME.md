@@ -18,7 +18,12 @@ Hierbij wordt uit gegaan van een aantal veronderstellingen:
 3. Sommige analyses zullen gebruik maken van het referentiegrootboekschema. 
 
 ### status januari 2017
+Het open source project is opgezet door ondergetekende. Doelstellingen van deze eerste aanzet zijn:
+- We hebben nu met name energie gestoken in het opzetten van de structuur en minder in het toevoegen van daadwerkelijke analyses.
+- Hiermee hopen we in een korte termijn het concept te kunnen beproeven (uiteraard moeten we daarvoor meer analyses toe voegen)
+- Tevens helpt dit om het initiatief 'tastbaar' te maken.
 
-- documenteren van een aantal analyses om het concept te beproeven
-- ervaring opdoen met documentatie in GitHub (Wiki, GitHub Pages, Readme.md files, etc.)
-- intiatief 'tastbaar' maken om te polsen hoe groot de interesse is om bij te dragen.
+Joris Joppe
+(joris (at) analys.io)
+
+>*Wat je over Joris moet weten:* vooral dat hij geen programmeur is (wel accountant en oprichter van analys.io). En verder dat hij weinig ervaring heeft met open source of de ondoorgrondelijke wegen van GitHub. Suggesties voor verbetering worden, mits voorzicht gebracht, op hun merites beoordeeld en mogelijk opgevolgd. Meer informatie over Joris kun je [hier](https://nl.linkedin.com/in/jorisjoppe) vinden.
