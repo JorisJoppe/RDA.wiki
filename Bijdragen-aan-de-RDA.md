@@ -1,2 +1,5 @@
 <img src="https://github.com/JorisJoppe/RDA/blob/master/images/logo.png"
  alt="rda logo" title="logo" align="right" width="80"/>
+Goed om te zien dat je op deze pagina terecht bent gekomen. Als je veel met data-analyse in het financieel-administratieve domein bezig bent, kun je vast een nuttige bijdrage leveren aan dit "body of knowledge". De 'open source' manier vereist wat kennis van versiebeheer en het volgen van een aantal simpele afspraken. Dit is niet moeilijk en als je de vaardigheid hebt om met ACL of IDEA te kunnen werken, krijg je dit vast ook onder de knie. 
+
+In de basis staan de instructies hiervoor op [deze pagina](https://github.com/JorisJoppe/RDA/wiki/Gebruik-van-de-RDA) maar er is wel wat meer. Mocht je geïnteresseerd zijn, stuur een mail naar joris  (at) analys.io dan kunnen we overleggen over de wijze waarop je een bijdrage wilt en kunt leveren en wat er voor nodig is om je aan de slag te helpen.  
