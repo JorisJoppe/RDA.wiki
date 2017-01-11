@@ -1,5 +1,5 @@
 <img src="https://github.com/JorisJoppe/RDA/blob/master/images/logo.png"
- alt="rda logo" title="logo" align="right" />
+ alt="rda logo" title="logo" align="right" width="80"/>
 ###Resources
 
 Deze ruimte is gereserveerd om te beschrijven welke datasets voorhanden zijn die gebruikt kunnen worden bij ontwikkelen en testen van analyses. We hopen dat op termijn bijvoorbeeld auditfiles met geanonimiseerde data te ontvangen van de belangrijke softwareleveranciers. De vraag is echter nog niet gesteld dus deze sectie is voorlopig nog leeg.
