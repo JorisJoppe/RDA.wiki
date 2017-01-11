@@ -4,7 +4,7 @@
 
 Deze ruimte is gereserveerd om te beschrijven welke datasets voorhanden zijn die gebruikt kunnen worden bij ontwikkelen en testen van analyses. We hopen dat op termijn bijvoorbeeld auditfiles met geanonimiseerde data te ontvangen van de belangrijke softwareleveranciers. De vraag is echter nog niet gesteld dus deze sectie is voorlopig nog leeg.
 
-###Contant
+###Contact
 
 Dit project en de bijbehorende code zijn op z'n zachtst gezegd een _work in progress_. Gezien de aard van het onderwerp zal dit hopelijk altijd zo blijven maar op dit moment is 'beginfase' wellicht nog een te groot woord.
 
