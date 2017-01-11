@@ -26,4 +26,4 @@ Het open source project is opgezet door ondergetekende. Doelstellingen van deze 
 Joris Joppe
 (joris (at) analys.io)
 
->*Wat je over Joris moet weten:* vooral dat hij geen programmeur is (wel accountant en oprichter van analys.io). En verder dat hij weinig ervaring heeft met open source of de ondoorgrondelijke wegen van GitHub. Suggesties voor verbetering worden, mits voorzicht gebracht, op hun merites beoordeeld en mogelijk opgevolgd. Meer informatie over Joris kun je [hier](https://nl.linkedin.com/in/jorisjoppe) vinden.
+>*Wat je over Joris moet weten:* vooral dat hij geen programmeur is (wel accountant en oprichter van analys.io). En verder dat hij weinig ervaring heeft met open source of de ondoorgrondelijke wegen van GitHub. Suggesties voor verbetering worden, mits voorzichtig gebracht, op hun merites beoordeeld en mogelijk opgevolgd. Meer informatie over Joris kun je [hier](https://nl.linkedin.com/in/jorisjoppe) vinden.
