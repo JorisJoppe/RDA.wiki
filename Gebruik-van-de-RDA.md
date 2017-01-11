@@ -1,5 +1,5 @@
 <img src="https://github.com/JorisJoppe/RDA/blob/master/images/logo.png"
- alt="rda logo" title="logo" align="right" />
+ alt="rda logo" title="logo" align="right" width="80"/>
 
 ### Voor wie is de RDA bestemd
 De referentieset data-analyse is bestemd voor iedereen die in de accountancy, fiscaliteit of gerelateerde domeinen regelmatig data-analyse inzet bij zijn/haar dagelijks werkzaamheden. Dit project veronderstelt dat je gemiddeld vaardig bent in één of meerdere van de leidende data-analyse tools die in deze domeinen gangbaar zijn. 
