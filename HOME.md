@@ -18,7 +18,7 @@ Hierbij wordt uit gegaan van een aantal veronderstellingen:
 3. Sommige analyses zullen gebruik maken van het referentiegrootboekschema. 
 
 ###Disclaimer
-Als je op zoek bent naar _data science-achtige_ moeilijke dingen - die zul je hier niet vinden. Alhoewel uitermate spannend, zijn zie in het domein waar dit project zich op richt niet heel vaak zinvol. Verwacht dan ook geen zaken zoals text analytics, statistische modellen of complexe algoritmes. Dat neemt niet weg dat er op GitHub vast heel veel goeie (en moeilijke) Python en R projecten te vinden zijn die dat wel in zich hebben en waar je je tanden op stuk kunt bijten. 
+Als je op zoek bent naar _data science-achtige_ moeilijke dingen - die zul je hier niet vinden. Alhoewel uitermate spannend, zijn die in het domein waar dit project zich op richt niet heel vaak zinvol. Verwacht dan ook geen zaken zoals text analytics, statistische modellen of complexe algoritmes. Dat neemt niet weg dat er op GitHub vast heel veel goeie (en moeilijke) Python en R projecten te vinden zijn die dat wel in zich hebben en waar je je tanden op stuk kunt bijten. 
 
 ###Status januari 2017
 Het open source project is opgezet door ondergetekende. Doelstellingen van deze eerste aanzet zijn:
